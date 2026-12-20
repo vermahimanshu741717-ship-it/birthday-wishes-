@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local config (optional - if you want to keep config.js private)
+# config.local.js
+
+# Large media files (optional - if using Git LFS instead)
+# photos/*.jpg
+# photos/*.png
+# audio/*.mp3
