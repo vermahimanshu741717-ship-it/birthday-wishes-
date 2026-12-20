@@ -17,12 +17,12 @@ const BIRTHDAY_CONFIG = {
     // Add your photo URLs or local file paths (place photos in the same folder)
     // Supported formats: .jpg, .jpeg, .png, .webp, .gif
     photos: [
-        "photos/photo1. jpg.jpeg",   // Your uploaded photos (exact filenames)
-        "photos/photo2. jpg.jpeg",
-        "photos/photo3. jpg.jpeg",
-        "photos/photo4. jpg.jpeg",
-        "photos/photo5. jpg.jpeg",
-        "photos/photo6. jpg.jpeg"
+        "photos/photo1.jpg",   // Your uploaded photos (exact filenames)
+        "photos/photo2.jpg",
+        "photos/photo3.jpg",
+        "photos/photo4.jpg",
+        "photos/photo5.jpg",
+        "photos/photo6.jpg"
     ],
     
     // Photo alt texts for accessibility (optional but recommended)
@@ -61,8 +61,8 @@ With all my love,`,
     // ============ AUDIO FILES ============
     // Place your audio files in the same folder or provide URLs
     // Supported formats: .mp3, .wav, .ogg, .m4a
-    voiceMessage: "audio/voice-message.mp3.m4a",    // Your recorded voice message
-    backgroundMusic: "audio/birthday-music.mp3.m4a", // Background music (loops automatically)
+    voiceMessage: "audio/voice-message.m4a",    // Your recorded voice message
+    backgroundMusic: "audio/birthday-music.m4a", // Background music (loops automatically)
     
     // ============ MUSIC SETTINGS ============
     musicVolume: 0.4,              // 0.0 to 1.0 (40% default - normal volume)
